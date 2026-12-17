@@ -114,3 +114,7 @@ run_linux.sh                Run the app on Linux
 3. Open a pull request back here with a short note on what you changed and how you tested it.
 
 Please keep the wiring pins and the JSON packet format as they are — firmware, app and report all depend on them. If you must change them, say so clearly in the pull request.
+
+## Licence
+
+MIT — see [LICENSE](LICENSE). Use it, fork it, build on it.
