@@ -1,0 +1,6 @@
+# Optional, only for the real-glove receiver (airdraw/receiver.py).
+# Install only what you use, before building the .exe if you want the
+# .exe to include hardware support:
+#   pip install -r requirements-hardware.txt
+pyserial
+bleak
